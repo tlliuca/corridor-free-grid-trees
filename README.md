@@ -55,4 +55,4 @@ lake build
 
 The default build checks `OMA.S_mo_186126.main` in [CorridorTrees.lean](CorridorTrees.lean). The theorem proves the counting identity and the finite-rank sampling bijection. Its axiom audit reports only `propext`, `Classical.choice` and `Quot.sound`. The Python determinant implementation is tested separately.
 
-Left to Solve reviews the translation before opening the proof for submission. Its formal-statement file contains the single placeholder required by that workflow. The standalone proof above is complete. [Official statement submission](https://github.com/lefttosolve2/open-math-agents/pull/134723) · [Two-row ladder corollary](Ladders.md) · [Apache License 2.0](LICENSE)
+Left to Solve requires the formal statement to reach its main branch before it accepts a separate proof submission. Its statement file contains the single placeholder required for that step. The standalone proof above is complete. [Official statement submission](https://github.com/lefttosolve2/open-math-agents/pull/134723) · [Two-row ladder corollary](Ladders.md) · [Apache License 2.0](LICENSE)
